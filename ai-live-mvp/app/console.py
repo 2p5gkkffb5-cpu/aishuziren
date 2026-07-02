@@ -37,7 +37,7 @@ def main() -> None:
                 print("commands: list, preload <deal_id>, switch <deal_id>, play, ask <question>, status, quit")
             elif command == "list":
                 for deal in service.list_deals():
-                    print(f"{deal.deal_id} | {deal.merchant_name} | {deal.title} | ¥{deal.price}")
+                    print(f"{deal.deal_id} | {deal.merchant_name} | {deal.title} | CNY {deal.price}")
             elif command == "preload":
                 items = service.preload_deal(arg)
                 print(f"preloaded {arg}: {len(items)} items")

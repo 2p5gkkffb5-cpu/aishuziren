@@ -4,5 +4,19 @@ __pycache__/
 .venv/
 venv/
 env/
+.env
+.env.local
+ai-live-mvp/.env
 
 ai-live-mvp/output/
+ai-live-mvp/.runtime/
+ai-live-mvp/logs/
+ai-live-mvp/data/uploads/
+ai-live-mvp/data/avatars/
+
+dist/
+logs/
+
+vendor/GPT-SoVITS/
+vendor/GPT-SoVITS-v2pro-package/
+vendor/*.zip

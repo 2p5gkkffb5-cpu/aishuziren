@@ -1,1 +1,2 @@
-# Stage 1 uses Python standard library only.
+# Core runtime uses the standard library; f2 is optional until real Douyin danmaku is enabled.
+f2

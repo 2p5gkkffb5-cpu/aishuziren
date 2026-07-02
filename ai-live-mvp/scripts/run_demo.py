@@ -16,7 +16,7 @@ def main() -> None:
 
     print("Loaded deals:")
     for deal in service.list_deals():
-        print(f"- {deal.deal_id}: {deal.merchant_name} / {deal.title} / ¥{deal.price}")
+        print(f"- {deal.deal_id}: {deal.merchant_name} / {deal.title} / CNY {deal.price}")
 
     print("\nPreload and start D001")
     service.switch_now("D001")
